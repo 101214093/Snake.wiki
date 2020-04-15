@@ -6,4 +6,6 @@ The Snake game is a game originated in the 1976 and numerous versions have been 
 
 **Issues Discovered**
 
+xamarin cannot run the program but visual studio can
+
 **Changes Made**
