@@ -1,3 +1,12 @@
+**Team Members:** 
+1. Abraham Tan Chiun Wu 101213825
+2. Didier Luther Ho Chih-Yuan 101214093
+3. Diana Lim Khai Hwai 101214129
+
+**Tutorial:**
+Group 2, 4pm-6pm
+
+
 Welcome to the Snake wiki!
 
 **Introduction**
