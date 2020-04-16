@@ -7,7 +7,6 @@
 Group 2, 4pm-6pm
 
 
-Welcome to the Snake wiki!
 
 **Introduction**
 
