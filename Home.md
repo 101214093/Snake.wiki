@@ -46,6 +46,11 @@ Comments added are listed below:
     10. Comment "generate new food when timer expired" is added to the codes that initialize the "food" by deleting it and 
        recreate it to another random position on the screen when the preset timer expired
 
+
+**Changes Made (Week 5)**
+
+
+
 **List of Extension Ideas**
 1. Input user name, keep track of the score 
 2. Compute the ranking 
