@@ -48,6 +48,7 @@ Comments added are listed below:
 
 
 **Missing code**
+
     1. Add length when the snake eat the food.
     2. Check collision with obstacles.
 
