@@ -47,8 +47,9 @@ Comments added are listed below:
        recreate it to another random position on the screen when the preset timer expired
 
 
-**Changes Made (Week 5)**
-
+**Missing code**
+    1. Add length when the snake eat the food.
+    2. Check collision with obstacles.
 
 
 **List of Extension Ideas**
